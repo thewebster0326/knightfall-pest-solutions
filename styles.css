@@ -209,6 +209,21 @@ fieldset{border:0}
 .reveal.in{opacity:1;transform:none}
 .card.reveal.in{transform:none}
 
+
+/* In Action 3D stage */
+.action-sub{color:#a8b9c8;margin-top:1.2rem;font-size:1.05rem;max-width:620px}
+.action-stage{position:relative;height:min(78vh,720px);min-height:480px;border-radius:28px;overflow:hidden;border:1px solid rgba(94,226,58,.2);
+  box-shadow:0 40px 100px -40px rgba(94,226,58,.25),inset 0 0 0 1px rgba(255,255,255,.03);cursor:crosshair;background:#07131d}
+#action3d{width:100%;height:100%;display:block}
+.hud{position:absolute;inset:0;pointer-events:none;display:flex;flex-direction:column;justify-content:space-between;padding:1.4rem}
+.counter{align-self:flex-start;display:flex;align-items:center;gap:.8rem;padding:.7rem 1.2rem .7rem .8rem;border-radius:18px;background:rgba(6,15,23,.7);backdrop-filter:blur(10px);border:1px solid rgba(94,226,58,.3)}
+.counter b{font-family:"Sora";font-size:1.7rem;min-width:2.4ch;text-align:center;color:var(--lime);text-shadow:0 0 20px var(--lime-glow)}
+.counter span{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#c3d1dd}
+.counter.bump b{animation:bump .35s var(--ease)}
+@keyframes bump{40%{transform:scale(1.35)}}
+.hint{align-self:center;display:flex;align-items:center;gap:.5rem;font-size:.85rem;color:#c3d1dd;padding:.55rem 1rem;border-radius:999px;background:rgba(6,15,23,.6);backdrop-filter:blur(8px);border:1px solid var(--line)}
+@media (max-width:760px){.action-stage{height:70vh;min-height:440px;border-radius:22px}.hud{padding:1rem}}
+
 /* ---------- Responsive ---------- */
 @media (max-width:1000px){
   .cards{grid-template-columns:repeat(2,1fr)}
